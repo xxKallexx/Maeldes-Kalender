@@ -1,0 +1,1 @@
+NEUSTART: Alle Dateien dieses Pakets in das Hauptverzeichnis des GitHub-Repositories hochladen und die alten Dateien ersetzen. GitHub Pages: main / (root). Neues Speicherschema verhindert, dass der defekte alte Fortschritt übernommen wird. Die 15 Bilder, 150 Nachrichten und Offline-Dateien sind enthalten.
